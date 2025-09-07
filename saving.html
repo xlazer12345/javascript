@@ -1,0 +1,71 @@
+<html lang="en">
+    <!--Jquery loader-->
+
+<head>
+
+	<meta charset="UTF-8">
+    <meta name="description" content="banking made easy">
+    <meta name="keywords" content="banking,javascript,money,cash,savings,loans">
+	<title>bankbank savings</title>
+    <link rel="shortcut icon" href="images/favicon.ico">
+	<link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/lightbox.css">
+    <link href="css/styles.css" rel="stylesheet" />
+
+
+</head>
+<nav>
+    <ol> 
+        <!--remeber to remove the ilink to keep the style.-->
+        <li class="navlist"><a href="index.html">Home</a></li> 
+        <li class="navlist"><a href="Emailform.html">Contact</a></li>
+        <li class="navlist"><a href="about.html">about us</a></li>
+        <li class="navlist">saving</li>
+        <li class="navlist"><a href="loans.html">loans</a></li>
+
+      
+        </ol>
+
+</nav>
+<body>
+    <main>
+    <h1> Savings</h1>
+    <p>Here at bank bank our amazing 33% savings rate will see your money grow massively </p>
+    <div class="container">
+        <h1>Investment Calculator</h1>
+        <div class="input-container">
+            <label for="initial-investment">
+                  Initial Investment ($):
+              </label>
+            <input type="number"
+                   id="initial-investment" 
+                   placeholder="Enter initial investment">
+        </div>
+        <div class="input-container">
+            <label for="interest-rate">
+                our competitve interest Rate is 33%
+              </label>
+        </div>
+        <div class="input-container">
+            <label for="investment-years">
+                  Number of Years:
+              </label>
+            <input type="number"
+                   id="investment-years"
+                   placeholder="Enter number of years">
+        </div>
+        <button id="calculate-button">
+              Calculate
+          </button>
+        <div id="result" 
+             class="result-container">
+          </div>
+    </div>
+    <script src="savings.js"></script></main>
+    <footer>
+        <p class="desc">THis is not a real bank, do not attempt to send money or use this for finnacial advice</p>
+    <p id="date"></p>
+    
+    <script src="footer.js"></script>
+    </footer>
+</body>
